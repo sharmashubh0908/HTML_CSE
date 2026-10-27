@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Table</title>
+</head>
+<body>
+
+    <h2>Student Information (Academic Year - 2026-2027)</h2>
+
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>S.No</th>
+            <th>Student Name</th>
+            <th>Roll No</th>
+            <th>Course</th>
+            <th>Theory Marks</th>
+            <th>Practical Marks</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td rowspan="3">Aman Sharma</td>
+            <td>101</td>
+            <td rowspan="3">B.Tech CSE</td>
+            <td>10</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>102</td>
+            <td>20</td>
+            <td>20</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>103</td>
+            <td>30</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Neha Verma</td>
+            <td>104</td>
+            <td>MBA</td>
+            <td>40</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Rohit Kumar</td>
+            <td>105</td>
+            <td>BBA</td>
+            <td>50</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Sneha Gupta</td>
+            <td>106</td>
+            <td>BCA</td>
+            <td>66</td>
+            <td>40</td>
+        </tr>
+        <tr>
+            <td colspan="4"><b>Total Students</b></td>
+            <td colspan="2" align="center"><b>6</b></td>
+        </tr>
+    </table>
+
+</body>
+</html>
