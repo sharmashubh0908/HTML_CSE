@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <h1>student registration</h1>
+    <form action="post">     
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" placeholder="Enter your username">
+    <br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email">
+    <br><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter your password">
+    <br><br>
+    <label for="gender">ENTER YOUR GENDER:</label>
+    <br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <br><br>
+    <label for="course">SELECT COURSE:</label>
+    <br>
+    <select id="course" name="course">
+        <option value="computer_science">Computer Science</option>
+        <option value="mathematics">Mathematics</option>
+        <option value="physics">Physics</option>
+    </select>
+    <br><br>
+    <label for="CONTACT">Contact:</label>
+    <input type="tel" id="CONTACT" name="CONTACT" placeholder="Enter your contact number">
+    <br><br>
+    <label for="ADDRESSS">Address:</label>
+    <textarea id="ADDRESSS" name="ADDRESSS" placeholder="Enter your address"></textarea>
+    <br><br>
+    <input type="submit" value="Register">
+    </form>
+</body>
+</html>
